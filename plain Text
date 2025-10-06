@@ -1,0 +1,13 @@
+Projet_BI_Marketing/
+|
+|-- README.md
+|-- TODO.md
+|
+|-- data/
+| |-- ventes.csv
+| |-- clients.csv
+| |-- marketing.csv
+|
+|-- correction/
+|-- CORRECTION_Synthese_Strategique.md
+|-- (Vous devrez créer le fichier .pbix vous-même)

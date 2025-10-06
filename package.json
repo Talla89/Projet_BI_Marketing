@@ -1,0 +1,12 @@
+{
+  "name": "projet_bi_marketing",
+  "version": "1.0.0",
+  "description": "**Client :** Un grand retailer européen de produits électroniques.\r **Problématique :** La direction marketing a du mal à mesurer l'efficacité et le retour sur investissement (ROI) de ses campagnes publicitaires. Elle a besoin d'un outil de pilotage pour prendre des décisions basées sur la donnée et optimiser les dépenses du prochain trimestre.\r **Votre Rôle :** En tant que Consultant BI, vous êtes chargé de créer un tableau de bord de bout en bout, de la préparation des données à la formulation de recommandations stratégiques.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
